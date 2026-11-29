@@ -23,6 +23,8 @@ jobs:
         run: node scripts/sync-youtube.js
       - name: 產生每首歌的網頁與 sitemap
         run: node scripts/build-song-pages.js
+      - name: 發布前檢查（失敗就不發布，GitHub 會寄信通知）
+        run: python3 scripts/site_check.py .
       - name: 發布更新
         env:
           SUMMARY: ${{ steps.sync.outputs.summary }}

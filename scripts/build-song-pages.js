@@ -11,6 +11,10 @@ const SITE = "https://chengcheming-ai.github.io/zhu-zai-shen-pang/";
 const CHANNEL = "https://www.youtube.com/channel/UCmoZoat_37Zbqo-Zpnze0TA";
 const EXTRA = '<a href="https://chengcheming-ai.github.io/interval-timer/" target="_blank" rel="noopener">間歇計時器</a>、<a href="https://chengcheming-ai.github.io/labor-calculator/" target="_blank" rel="noopener">勞工權益計算機</a>';
 
+/* styles.css 版本號沿用首頁的 ?v=，首頁改版時歌曲頁會一起更新快取 */
+const CSS_V = ((fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=([\w.-]+)/) || [])[1]);
+const CSS_Q = CSS_V ? "?v=" + CSS_V : "";
+
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const ld = (o) => '<script type="application/ld+json">' + JSON.stringify(o).replace(/</g, "\\u003c") + "</script>";
 
@@ -59,7 +63,7 @@ function page({ up, url, title, desc, image, data, body }) {
   <meta name="theme-color" content="#101a36">
   <link rel="icon" href="${up}assets/icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="${up}assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="${up}styles.css">
+  <link rel="stylesheet" href="${up}styles.css${CSS_Q}">
   <link rel="stylesheet" href="${up}song.css">
   ${data.map(ld).join("\n  ")}
 </head>
