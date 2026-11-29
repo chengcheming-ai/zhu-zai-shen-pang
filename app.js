@@ -176,6 +176,7 @@
 
   function failLoad() {
     waiting = false;
+    if (window.errlog) window.errlog("youtube", "播放器程式載入失敗");
     toast("播放器載入失敗，請稍後再試，或在 YouTube 開啟這首歌。");
   }
 
@@ -224,7 +225,8 @@
     updateFloating();
   }
 
-  function onYouTubeError() {
+  function onYouTubeError(e) {
+    if (window.errlog) window.errlog("youtube", "代碼" + (e && e.data) + " " + currentSong().zh);
     if (!usingAudio()) onError();
   }
 
