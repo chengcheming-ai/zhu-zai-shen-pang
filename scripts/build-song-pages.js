@@ -163,5 +163,5 @@ fs.writeFileSync(path.join(OUT, "index.html"), indexPage(songs, map));
 const urls = [SITE, SITE + "songs/"].concat(songs.map((s) => SITE + "songs/" + map[s.zh] + "/"));
 const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   urls.map((u) => "  <url>\n    <loc>" + u + "</loc>\n  </url>\n").join("") + "</urlset>\n";
-["sitemap.xml", "sitemap-pages.xml"].forEach((f) => fs.writeFileSync(path.join(ROOT, f), xml));
+fs.writeFileSync(path.join(ROOT, "sitemap-pages.xml"), xml);  // sitemap.xml 已停用（2026-11-29）
 console.log("產生 " + songs.length + " 首歌曲頁、總覽頁與 sitemap（" + urls.length + " 個網址）");
