@@ -49,7 +49,7 @@ function page({ up, url, title, desc, image, data, body }) {
 <html lang="zh-Hant-TW">
 <head>
   <meta charset="utf-8">
-  <script src="${up}errlog.js?v=1"></script>
+  <script src="${up}errlog.js?v=2"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(desc)}">
