@@ -28,7 +28,7 @@ window.SONGS = [
 {"id":"mtx4GEKiswY","zh":"縫好的心","en":"Perfectly Healed","time":"4:56","theme":"安靜親近","verse":{"text":"壓傷的蘆葦，他不折斷；將殘的燈火，他不吹滅。他憑真實將公理傳開。","ref":"以賽亞書 42:3"}},
 {"id":"ZqZOuxGTnTc","zh":"你是良善","en":"You Are Good","time":"3:38","theme":"恩典喜樂","verse":{"text":"我一生一世必有恩惠慈愛隨著我；我且要住在耶和華的殿中，直到永遠。","ref":"詩篇 23:6"}},
 {"id":"vQ8UkmlyhM4","zh":"把手舉起來","en":"Raise Your Hands","time":"3:45","theme":"歡呼讚美","verse":{"text":"你們當向聖所舉手，稱頌耶和華！","ref":"詩篇 134:2"}},
-{"id":"f85yUW-uMD4","zh":"向光而歌","en":"Sing to the Light","time":"4:38","theme":"晨光盼望","verse":{"text":"他對我說：「我的恩典夠你用的，因為我的能力是在人的軟弱上顯得完全。」所以，我更喜歡誇自己的軟弱，好叫基督的能力覆庇我。","ref":"哥林多後書 12:9"}},
+{"id":"lFEXQ-4-UxQ","zh":"向光而歌","en":"Sing to the Light","time":"4:38","theme":"晨光盼望","verse":{"text":"他對我說：「我的恩典夠你用的，因為我的能力是在人的軟弱上顯得完全。」所以，我更喜歡誇自己的軟弱，好叫基督的能力覆庇我。","ref":"哥林多後書 12:9"}},
 {"id":"RgxklPbp6G0","zh":"主你真美好","en":"You Are So Good, Lord","time":"4:00","theme":"恩典喜樂","verse":{"text":"你們要嘗嘗主恩的滋味，便知道他是美善；投靠他的人有福了！","ref":"詩篇 34:8"}},
 {"id":"YtnAPWS7AOw","zh":"起來歌唱","en":"Rise and Sing","time":"4:36","theme":"晨光盼望","verse":{"text":"曠野和乾旱之地必然歡喜；沙漠也必快樂；又像玫瑰開花","ref":"以賽亞書 35:1"}},
 {"id":"4qwlwP8BG10","zh":"亮光進來了","en":"Light Has Come In","time":"4:05","theme":"晨光盼望","verse":{"text":"興起，發光！因為你的光已經來到！耶和華的榮耀發現照耀你。","ref":"以賽亞書 60:1"}},
